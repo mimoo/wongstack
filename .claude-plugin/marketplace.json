@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "wongstack",
+  "description": "Agent skills for turning manual engineering loops into unattended, verifiable workflows.",
+  "version": "0.1.0",
+  "owner": {
+    "name": "David Wong"
+  },
+  "plugins": [
+    {
+      "name": "wongstack",
+      "source": "./",
+      "description": "Skills for auditing codebases for manual bottlenecks and converting them into auto-research loops (wongify).",
+      "version": "0.1.0",
+      "author": {
+        "name": "David Wong"
+      },
+      "category": "development"
+    }
+  ]
+}

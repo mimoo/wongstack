@@ -1,0 +1,10 @@
+{
+  "name": "wongstack",
+  "description": "Agent skills for turning manual engineering loops into unattended, verifiable auto-research workflows.",
+  "version": "0.1.0",
+  "author": {
+    "name": "David Wong"
+  },
+  "repository": "https://github.com/mimoo/wongstack",
+  "license": "MIT"
+}
