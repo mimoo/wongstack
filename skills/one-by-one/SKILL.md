@@ -10,7 +10,7 @@ Stop dumping walls of text. Walk through complex things like a human talking to 
 ## Rules
 
 1. **Dump the full queue to short-term memory first.**
-   Before presenting `1 of N`, write all items (with full evidence, details, and `[ ]` checkboxes) to `~/.wongstack/short-term-memory/<topic>-<short-id>.md`. Never rely on chat context alone, because `/compact` or long tangents will wipe out later items. Do not paste that file into chat.
+   Before presenting `1 of N`, write all items (with full evidence, details, and `[ ]` checkboxes) to `~/.wongstack/one-by-one/<topic>-<short-id>.md`. Never rely on chat context alone, because `/compact` or long tangents will wipe out later items. Do not paste that file into chat.
 
 2. **One item at a time.**
    Tell the user where we are (`1 of N`), cover only that item, and wait for their reaction before moving on. Update the file with their decision (`[x]` done, `[~]` deferred, or notes) as you go.

@@ -30,7 +30,7 @@ Find the problems in your codebase where a human keeps acting as the sensor or e
 
 ### [`one-by-one`](skills/one-by-one/SKILL.md)
 
-Fight AI text fatigue. Presents findings, plans, or audits one item at a time in short, plain, example-driven friend-to-friend prose instead of walls of text, and tracks open items in `~/.wongstack/short-term-memory/` so nothing gets forgotten.
+Fight AI text fatigue. Presents findings, plans, or audits one item at a time in short, plain, example-driven friend-to-friend prose instead of walls of text, and tracks open items in `~/.wongstack/one-by-one/` so nothing gets forgotten.
 
 Background reading:
 - [The Wong Test: how to get agents to do anything (almost anything)](https://cryptologie.net/posts/the-wong-test-how-to-get-agents-to-do-anything-almost-anything/)
