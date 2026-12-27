@@ -1,6 +1,6 @@
 # wongstack
 
-Agent skills for turning manual engineering loops into unattended, verifiable workflows.
+Agent skills for turning manual engineering loops into unattended, verifiable workflows, and keeping agent communication readable.
 
 ## Install
 
@@ -27,6 +27,10 @@ Find the problems in your codebase where a human keeps acting as the sensor or e
 
 - **Stage 1 (default, read-only):** Audits recent git churn, issues, benchmarks, and past agent threads to surface the top 3 recurring tuning problems, ranked from easiest valid environment to hardest. Designs the mutable box, metric, Goodhart defense, attribution setup, and Level 1 starting gate for each.
 - **Stage 2 (on approval):** Scaffolds the Level 1 arena: a frozen single-command scorer, dev/holdout fixtures, `program.md`, and an append-only `results.tsv` initialized with a baseline run.
+
+### [`one-by-one`](skills/one-by-one/SKILL.md)
+
+Fight AI text fatigue. Presents findings, plans, or audits one item at a time in short, plain, example-driven friend-to-friend prose instead of walls of text, and tracks open items in `~/.wongstack/short-term-memory/` so nothing gets forgotten.
 
 Background reading:
 - [The Wong Test: how to get agents to do anything (almost anything)](https://cryptologie.net/posts/the-wong-test-how-to-get-agents-to-do-anything-almost-anything/)

@@ -10,7 +10,7 @@
     {
       "name": "wongstack",
       "source": "./",
-      "description": "Skills for auditing codebases for manual bottlenecks and converting them into auto-research loops (wongify).",
+      "description": "Skills for auto-research loops (wongify) and anti-wall-of-text communication (one-by-one).",
       "version": "0.1.0",
       "author": {
         "name": "David Wong"
